@@ -1,18 +1,23 @@
 import { Button } from "react-bootstrap";
 import "./App.css";
 import { toast } from "react-toastify";
+import { SiUfc } from "react-icons/si";
 
 function App() {
   const notify = () => {
-    toast.success("nice one");
+    toast.error("nice one");
   };
   return (
     <>
       <section id="center">
         <h1>Comming soon</h1>
         <Button variant="primary" onClick={notify}>
-          Primary
+          fight
         </Button>
+        <div className="ufc">
+          <SiUfc />
+        </div>
+        <SiUfc />
       </section>
     </>
   );
