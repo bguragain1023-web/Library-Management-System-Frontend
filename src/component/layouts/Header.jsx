@@ -1,37 +1,35 @@
-import Button from "react-bootstrap/Button";
 import Container from "react-bootstrap/Container";
-import Form from "react-bootstrap/Form";
 import Nav from "react-bootstrap/Nav";
 import Navbar from "react-bootstrap/Navbar";
+import { Link } from "react-router-dom";
+import logo from "../../assets/logo.png";
+import { FaHome } from "react-icons/fa";
 
 const Header = () => {
   return (
     <>
-      <Navbar expand="sm" className="bg-transparent">
-        <Container>
-          <Navbar.Brand href="#" className="logo">
-            Library Management System
-          </Navbar.Brand>
+      <Navbar expand="sm" className="bg-transparent" data-bs-theme="dark">
+        <Container className="d-flex justify-content-between align-items-center">
+          <Link to="/">
+            <img src={logo} width="150px" alt="logo" />
+          </Link>
           <Navbar.Toggle aria-controls="navbarScroll" />
           <Navbar.Collapse id="navbarScroll">
             <Nav
               className="me-auto my-2 my-lg-0"
-              //   style={{ maxHeight: "100px" }}
+              style={{ maxHeight: "100px" }}
               navbarScroll
             >
-              <Nav.Link href="#action1">Home</Nav.Link>
-              <Nav.Link href="#action2">Login</Nav.Link>
-              <Nav.Link href="#action2">Signup</Nav.Link>
+              <Link className="nav-link" to="/">
+                <FaHome /> Home
+              </Link>
+              <Link className="nav-link" to="/login">
+                Login
+              </Link>
+              <Link className="nav-link" to="/signup">
+                Signup
+              </Link>
             </Nav>
-            <Form className="d-flex">
-              <Form.Control
-                type="search"
-                placeholder="Search"
-                className="me-2"
-                aria-label="Search"
-              />
-              <Button variant="outline-light">Search</Button>
-            </Form>
           </Navbar.Collapse>
         </Container>
       </Navbar>

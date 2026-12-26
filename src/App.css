@@ -5,19 +5,8 @@
 }
 /* Headers */
 
-.logo {
-  --bs-navbar-brand-color: var(--teritory);
-  --bs-navbar-brand-hover-color: var(--teritory);
-  font-weight: bolder;
-
-  font-size: 3rem;
-}
 * {
   background: var(--primary);
-  color: white;
-}
-
-.nav-link {
   color: white;
 }
 
