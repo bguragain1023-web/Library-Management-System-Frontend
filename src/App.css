@@ -3,24 +3,48 @@
   --secondary: #fefffa;
   --teritory: #04f800b6;
 }
-/* Headers */
-
-* {
-  background: var(--primary);
-  color: white;
-}
+/* Layout */
 
 .main {
   min-height: 90vh;
 }
+.navbar {
+  background: var(--primary);
+}
 
 .navbar .nav-link {
   --bs-nav-link-color: var(--secondary);
-  --bs-nav-link-hover-color: var(--secondary);
-  transition: transform 0.2s ease-in-out;
+  --bs-nav-link-hover-color: var(--teritory);
+  transition: transform 0.3s ease-in-out;
   --bs-navbar-active-color: rgba(var(--secondary), 1);
 }
 
 .navbar .nav-link:hover {
   transform: scale(1.2);
+}
+
+.footer {
+  background: var(--primary);
+  color: white;
+}
+
+.rightColumn {
+  background: var(--secondary);
+}
+.leftColumn {
+  background: var(--primary);
+}
+
+.sidebarLink {
+  color: white;
+  text-decoration: none;
+  padding: 10px;
+  margin: 10px;
+  cursor: pointer;
+  transition: all 0.3s ease-in-out;
+}
+
+.sidebarLink:hover {
+  transform: scale(1.2);
+  color: var(--teritory);
 }

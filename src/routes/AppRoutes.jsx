@@ -5,8 +5,17 @@ import {
   SignUpPage,
   SignInPage,
   ForgetPassword,
+  BookLandingPage,
+  Books,
+  UserPage,
+  NewBookPage,
+  EditBook,
+  Profile,
+  ReviewsPage,
+  Borrowpage,
 } from "../pages";
 import { DefualtLayout } from "../component/layouts/DefualtLayout";
+import UserLayout from "../component/layouts/UserLayout";
 
 const AppRoutes = () => {
   return (
@@ -22,7 +31,17 @@ const AppRoutes = () => {
         </Route>
 
         {/* private Pages */}
-        <Route path="/user" element={<DashboardPage />} />
+        <Route path="/user" element={<UserLayout />}>
+          <Route index element={<DashboardPage />} />
+          <Route path="books" element={<Books />} />
+          <Route path="all" element={<UserPage />} />
+          <Route path="new-book" element={<NewBookPage />} />
+          <Route path="edit-book" element={<EditBook />} />
+          <Route path="booklanding" element={<BookLandingPage />} />
+          <Route path="profile" element={<Profile />} />
+          <Route path="review" element={<ReviewsPage />} />
+          <Route path="borrow" element={<Borrowpage />} />
+        </Route>
       </Routes>
     </>
   );

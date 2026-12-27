@@ -4,11 +4,13 @@ import Navbar from "react-bootstrap/Navbar";
 import { Link } from "react-router-dom";
 import logo from "../../assets/logo.png";
 import { FaHome } from "react-icons/fa";
+import { PiSignInBold } from "react-icons/pi";
+import { PiUploadSimpleBold } from "react-icons/pi";
 
 const Header = () => {
   return (
     <>
-      <Navbar expand="sm" className="bg-transparent" data-bs-theme="dark">
+      <Navbar expand="sm" className="navbar" data-bs-theme="dark">
         <Container className="d-flex justify-content-between align-items-center">
           <Link to="/">
             <img src={logo} width="150px" alt="logo" />
@@ -24,16 +26,15 @@ const Header = () => {
                 <FaHome /> Home
               </Link>
               <Link className="nav-link" to="/login">
-                Login
+                <PiSignInBold /> Login
               </Link>
               <Link className="nav-link" to="/signup">
-                Signup
+                <PiUploadSimpleBold /> Signup
               </Link>
             </Nav>
           </Navbar.Collapse>
         </Container>
       </Navbar>
-      <hr />
     </>
   );
 };

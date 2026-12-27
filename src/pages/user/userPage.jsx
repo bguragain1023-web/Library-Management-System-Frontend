@@ -1,5 +1,5 @@
-const userPage = () => {
-  return <div>userPage</div>;
+const UserPage = () => {
+  return <div>UserPage</div>;
 };
 
-export default userPage;
+export default UserPage;
