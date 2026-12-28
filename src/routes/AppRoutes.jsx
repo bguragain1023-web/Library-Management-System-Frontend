@@ -13,9 +13,9 @@ import {
   Profile,
   ReviewsPage,
   Borrowpage,
-} from "../pages";
-import { DefualtLayout } from "../component/layouts/DefualtLayout";
-import UserLayout from "../component/layouts/UserLayout";
+} from "@pages";
+import { DefualtLayout } from "@component/layouts/DefualtLayout";
+import UserLayout from "@component/layouts/UserLayout";
 
 const AppRoutes = () => {
   return (
